@@ -1,1 +1,1 @@
-Welcome to the swattr wiki!
+Welcome to the Swattr wiki!
